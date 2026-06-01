@@ -1,0 +1,10 @@
+{
+  "daysToSuppressNewUpdates": 7,
+  "dismissedVersionsByPluginId": {},
+  "showIconOnMobile": true,
+  "showNotificationOnNewUpdate": true,
+  "excludeBetaVersions": true,
+  "excludeDisabledPlugins": true,
+  "minUpdateCountToShowIcon": 0,
+  "hoursBetweenCheckingForUpdates": 24
+}

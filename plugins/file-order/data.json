@@ -1,0 +1,7 @@
+{
+  "delimiter": " ",
+  "prefixMinLength": 3,
+  "startingIndex": 1,
+  "ignorePattern": "^index\\.md$",
+  "ignoreFolderFile": true
+}

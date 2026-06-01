@@ -1,0 +1,52 @@
+{
+  "settings": {
+    "migrated": 6,
+    "iconPacksPath": ".obsidian/icons",
+    "fontSize": 16,
+    "emojiStyle": "native",
+    "iconColor": "#6c4a87",
+    "recentlyUsedIcons": [
+      "LiFlag",
+      "LiGlobe2",
+      "LiSparkles",
+      "LiMapPin",
+      "LiStickyNote",
+      "LiFolder",
+      "LiKanbanSquare",
+      "LiUser",
+      "LiPenTool",
+      "LiBook"
+    ],
+    "recentlyUsedIconsSize": 19,
+    "rules": [],
+    "extraMargin": {
+      "top": 0,
+      "right": 4,
+      "bottom": 0,
+      "left": 0
+    },
+    "iconInTabsEnabled": true,
+    "iconInTitleEnabled": true,
+    "iconInFrontmatterEnabled": true,
+    "iconsBackgroundCheckEnabled": true,
+    "iconsInNotesEnabled": true,
+    "iconIdentifier": ":",
+    "iconInTitlePosition": "above",
+    "iconInFrontmatterFieldName": "icon",
+    "iconColorInFrontmatterFieldName": "iconColor",
+    "iconsInLinksEnabled": true,
+    "lucideIconPackType": "native",
+    "debugMode": false,
+    "useInternalPlugins": true
+  },
+  "Neverland/Book": "LiFolder",
+  "Neverland": "LiBook",
+  "Days of Merry & Bright": "LiBook",
+  "Neverland/Notes": "LiFolder",
+  "Neverland/Characters.canvas": "LiUser",
+  "Neverland/Creatures.canvas": "LiStickyNote",
+  "Neverland/Items.canvas": "LiStickyNote",
+  "Neverland/Locations.canvas": "LiMapPin",
+  "Neverland/Magic System.canvas": "LiSparkles",
+  "Neverland/Worldbuilding.canvas": "LiGlobe2"
+}

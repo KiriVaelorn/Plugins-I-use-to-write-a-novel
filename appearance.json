@@ -1,0 +1,13 @@
+{
+  "accentColor": "#ff5e5b",
+  "theme": "obsidian",
+  "cssTheme": "Fancy-a-Story",
+  "baseFontSize": 17,
+  "showViewHeader": false,
+  "translucency": false,
+  "interfaceFontFamily": "Inter",
+  "enabledCssSnippets": [
+    "ITS-STATBLOCK-SNIPPET"
+  ],
+  "textFontFamily": "Hedvig Letters Serif 14pt"
+}
